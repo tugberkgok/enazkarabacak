@@ -4,6 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Elif Nazlı Karabacak — Psikolojik Danışman</title>
+<meta name="description" content="Psikolojik Danışman Elif Nazlı Karabacak — Bakırköy, Beylikdüzü ve online seanslarla yetişkin, ergen ve çift danışmanlığı. Ücretsiz 15 dakikalık ön görüşme.">
+<link rel="canonical" href="https://elifnazlikarabacak.com/">
+<meta name="theme-color" content="#E8F2E8">
+
+<!-- Favicon -->
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<!-- Paylaşım önizlemesi (WhatsApp, Instagram, X, LinkedIn vb.) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Elif Nazlı Karabacak">
+<meta property="og:url" content="https://elifnazlikarabacak.com/">
+<meta property="og:title" content="Elif Nazlı Karabacak — Psikolojik Danışman">
+<meta property="og:description" content="Bakırköy, Beylikdüzü ve online seanslar. Ücretsiz 15 dakikalık ön görüşme için randevu oluşturun.">
+<meta property="og:image" content="https://elifnazlikarabacak.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Psikolojik Danışman Elif Nazlı Karabacak">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-01KST16TY0"></script>
@@ -256,13 +276,6 @@ nav.scrolled {
   width: 100%; height: 100%; object-fit: cover;
 }
 
-.hero-photo-placeholder {
-  display: flex; flex-direction: column; align-items: center; gap: .8rem;
-  color: var(--muted);
-}
-.hero-photo-placeholder svg { opacity: .35; }
-.hero-photo-placeholder p { font-size: .8rem; font-style: italic; text-align: center; }
-
 /* Floating cards */
 .float-card {
   position: absolute;
@@ -361,64 +374,6 @@ section { padding: var(--gap) clamp(1.5rem, 5vw, 4rem); }
   font-size: .7rem; font-weight: 500;
   letter-spacing: .08em; text-transform: uppercase;
   color: var(--muted); display: block; margin-top: .3rem;
-}
-
-/* Eğitimler — timeline tarzı accordion */
-.edu-accordion { display: flex; flex-direction: column; gap: .4rem; }
-
-.edu-item {
-  border-radius: 14px;
-  overflow: hidden;
-  border: 1px solid var(--sage-light);
-  transition: box-shadow .2s;
-}
-.edu-item:hover { box-shadow: 0 4px 20px rgba(45,74,48,.08); }
-
-.edu-header {
-  width: 100%; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 1rem;
-  padding: 1rem 1.2rem;
-  text-align: left;
-}
-
-.edu-emoji { font-size: 1.1rem; flex-shrink: 0; }
-
-.edu-header-text {
-  flex: 1;
-  font-family: var(--serif);
-  font-size: 1rem; font-weight: 400;
-  color: var(--forest);
-}
-
-.edu-chevron {
-  width: 20px; height: 20px; flex-shrink: 0;
-  border-radius: 50%; border: 1.5px solid var(--sage);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--sage); font-size: .75rem;
-  transition: transform .3s, background .2s;
-}
-.edu-item.open .edu-chevron {
-  transform: rotate(45deg);
-  background: var(--sage); color: white;
-}
-
-.edu-body {
-  display: none;
-  padding: 0 1.2rem 1.2rem 3.4rem;
-}
-.edu-item.open .edu-body { display: block; }
-
-.edu-list {
-  list-style: none; display: flex; flex-direction: column; gap: .35rem;
-}
-.edu-list li {
-  font-size: .85rem; color: var(--muted);
-  padding-left: .9rem; position: relative;
-}
-.edu-list li::before {
-  content: ''; position: absolute; left: 0; top: .6em;
-  width: 5px; height: 5px; border-radius: 50%;
-  background: var(--sage-light);
 }
 
 /* ── ÇALIŞMA ALANLARI ── */
@@ -730,7 +685,6 @@ section { padding: var(--gap) clamp(1.5rem, 5vw, 4rem); }
   font-size: 1.2rem; flex-shrink: 0;
 }
 .ci-mail      { background: var(--sage-pale); }
-.ci-whatsapp  { background: #e8f5e9; }
 .ci-instagram { background: #fce4ec; }
 
 .ccard-text h4 {
@@ -1012,7 +966,6 @@ section { padding: var(--gap) clamp(1.5rem, 5vw, 4rem); }
 .cal-day:hover:not(.disabled):not(.empty) { background: var(--sage-pale); }
 .cal-day.disabled { color: var(--sage-light); cursor: not-allowed; }
 .cal-day.empty { cursor: default; }
-.cal-day.today { font-weight: 700; color: var(--sage); }
 .cal-day.selected { background: var(--forest); color: var(--white); font-weight: 600; }
 
 .cal-footer { display: flex; justify-content: space-between; margin-top: .8rem; padding-top: .7rem; border-top: 1px solid var(--sage-pale); }
@@ -1269,7 +1222,7 @@ footer a { color: var(--sage-light); text-decoration: none; }
   <div class="hero-visual">
     <div class="hero-photo-container">
       <div class="hero-photo-mask">
-        <img src="photo.jpeg" alt="Elif Nazlı Karabacak">
+        <img src="photo.jpeg" alt="Elif Nazlı Karabacak" width="1114" height="1600" fetchpriority="high">
       </div>
 
       <div class="float-card float-card-1">
@@ -1740,16 +1693,15 @@ footer a { color: var(--sage-light); text-decoration: none; }
               </div>
             </div>
             <div class="datetime-summary" id="datetime-summary">Henüz tarih seçilmedi.</div>
-            <input type="hidden" id="appt-date" name="appt-date">
-            <input type="hidden" id="appt-time" name="appt-time">
+            <!-- name yok: değerler gönderimde Türkçe başlıklarla eklenir -->
+            <input type="hidden" id="appt-date">
+            <input type="hidden" id="appt-time">
           </div>
 
           <div class="appt-field">
             <label for="appt-name">Ad Soyad <span class="appt-required">*</span></label>
             <input type="text" id="appt-name" name="appt-name" placeholder="Adınız Soyadınız" required>
           </div>
-
-          <input type="hidden" name="appt-contact-pref" value="eposta">
 
           <div class="appt-row">
             <div class="appt-field">
@@ -1814,7 +1766,7 @@ footer a { color: var(--sage-light); text-decoration: none; }
             <div class="ccard-icon ci-instagram">📸</div>
             <div class="ccard-text">
               <h4>Instagram</h4>
-              <span>@pskdanelifnazlikarabacak</span>
+              <span>@pskdanenazlikarabacak</span>
             </div>
           </a>
         </div>
@@ -1865,17 +1817,20 @@ footer a { color: var(--sage-light); text-decoration: none; }
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2025 Elif Nazlı Karabacak — Psikolojik Danışman &nbsp;·&nbsp;
+  <p>© <span id="footer-year">2026</span> Elif Nazlı Karabacak — Psikolojik Danışman &nbsp;·&nbsp;
     <a href="mailto:elifnazlikarabacak@gmail.com">elifnazlikarabacak@gmail.com</a>
   </p>
 </footer>
 
 <script>
+// Footer yılı
+document.getElementById('footer-year').textContent = new Date().getFullYear();
+
 // Nav scroll
 const nav = document.getElementById('main-nav');
 window.addEventListener('scroll', () => {
   nav.classList.toggle('scrolled', window.scrollY > 40);
-});
+}, { passive: true });
 
 // Hamburger
 const burger = document.getElementById('hamburger');
@@ -1899,16 +1854,6 @@ document.querySelectorAll('.sss-header').forEach(btn => {
     const item = btn.closest('.sss-item');
     const wasOpen = item.classList.contains('open');
     document.querySelectorAll('.sss-item').forEach(i => i.classList.remove('open'));
-    if (!wasOpen) item.classList.add('open');
-  });
-});
-
-// Edu accordion
-document.querySelectorAll('.edu-header').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const item = btn.closest('.edu-item');
-    const wasOpen = item.classList.contains('open');
-    document.querySelectorAll('.edu-item').forEach(i => i.classList.remove('open'));
     if (!wasOpen) item.classList.add('open');
   });
 });
@@ -1987,7 +1932,6 @@ document.querySelectorAll('.dnav-btn').forEach(btn => {
       if (d < minDate) {
         cell.classList.add('disabled');
       } else {
-        if (d.getTime() === today.getTime()) cell.classList.add('today');
         if (selectedDate && d.getTime() === selectedDate.getTime()) cell.classList.add('selected');
         cell.addEventListener('click', () => {
           selectedDate = d;
@@ -2058,7 +2002,20 @@ document.querySelectorAll('.dnav-btn').forEach(btn => {
   document.getElementById('minUp').addEventListener('click', () => { min = min === 0 ? 30 : 0; updateStepper(); });
   document.getElementById('minDown').addEventListener('click', () => { min = min === 0 ? 30 : 0; updateStepper(); });
 
-  timeInput.value = '10:00';
+  // Form sıfırlandığında (başarılı gönderim sonrası) tarih/saat seçimini de temizle.
+  // form.reset() gizli input'ları ve bu bileşenin iç durumunu sıfırlamaz.
+  trigger.closest('form').addEventListener('reset', () => {
+    selectedDate = null;
+    hour = 10; min = 0;
+    dateVal.textContent = 'Tarih seçin';
+    dateVal.classList.add('placeholder');
+    dateInput.value = '';
+    viewYear = today.getFullYear(); viewMonth = today.getMonth();
+    renderCalendar();
+    updateStepper();
+  });
+
+  updateSummary();
   renderCalendar();
 })();
 
@@ -2094,14 +2051,12 @@ if (apptForm) {
         statusEl.textContent = 'Randevu talebiniz başarıyla iletildi. En kısa sürede sizinle iletişime geçilecektir.';
         statusEl.classList.add('show', 'success');
         apptForm.reset();
-        document.getElementById('date-val').textContent = 'Tarih seçin';
-        document.getElementById('date-val').classList.add('placeholder');
       } else {
-        statusEl.textContent = 'Bir sorun oluştu, lütfen tekrar deneyin veya doğrudan WhatsApp / e-posta ile ulaşın.';
+        statusEl.textContent = 'Bir sorun oluştu, lütfen tekrar deneyin veya doğrudan e-posta ile ulaşın.';
         statusEl.classList.add('show', 'error');
       }
     } catch (err) {
-      statusEl.textContent = 'Bağlantı hatası oluştu. Lütfen tekrar deneyin veya doğrudan WhatsApp / e-posta ile ulaşın.';
+      statusEl.textContent = 'Bağlantı hatası oluştu. Lütfen tekrar deneyin veya doğrudan e-posta ile ulaşın.';
       statusEl.classList.add('show', 'error');
     } finally {
       submitBtn.disabled = false;
